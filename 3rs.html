@@ -1,0 +1,49 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model</title>
+
+    <style>
+        .a {
+            height:200px;
+            max-width: 200px;
+            background-color: red;
+            border: 5px solid green;
+            padding: 10px;
+            margin: 20px ;
+            box-sizing: content-box;
+            max-height: 300px;
+            overflow: scroll;
+        }
+        .b {
+            height: 200px;
+            width: 200px;
+            background-color: blue;
+            border: 5px solid green;
+            padding: 10px;
+            margin: 20px;
+            box-sizing: border-box;
+            max-height: 300px;
+            overflow: auto;
+        }
+
+        /* margin: top right bottom left */
+    </style>
+</head>
+
+<body>
+    <div class="a">box1
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo nam accusamus commodi id, esse aliquid rem reiciendis molestiae tenetur deleniti quae at corporis autem ipsa error repudiandae placeat sequi non! Dolores aliquid reiciendis, soluta repudiandae itaque rerum neque corporis exercitationem asperiores consequuntur, eveniet provident nam accusamus est ut assumenda, cupiditate dolore alias voluptate at! Dolorum doloremque assumenda labore facilis velit, blanditiis, temporibus est reprehenderit, reiciendis tempore commodi esse cum doloribus nisi iusto molestiae provident? Sed fugiat ipsa nemo ullam rerum similique earum quos laudantium aliquam ipsum blanditiis, consectetur, beatae, dolorem est cupiditate! Quae dignissimos minus explicabo esse quos dolorum inventore!
+    </div>
+    <div class="b">box2 
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo nam accusamus commodi id, esse aliquid rem reiciendis molestiae tenetur deleniti quae at corporis autem ipsa error repudiandae placeat sequi non! Dolores aliquid reiciendis, soluta repudiandae itaque rerum neque corporis exercitationem asperiores consequuntur, eveniet provident nam accusamus est ut assumenda, cupiditate dolore alias voluptate at! Dolorum doloremque assumenda labore facilis velit, blanditiis, temporibus est reprehenderit, reiciendis tempore commodi esse cum doloribus nisi iusto molestiae provident? Sed fugiat ipsa nemo ullam rerum similique earum quos laudantium aliquam ipsum blanditiis, consectetur, beatae, dolorem est cupiditate! Quae dignissimos minus explicabo esse quos dolorum inventore!
+    </div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbOSsqCeOQWBu_jbzCVta-huSyH92T7cnyrM-1zg2-rg&s " alt="box model" width="400" height="300">
+   
+    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbOSsqCeOQWBu_jbzCVta-huSyH92T7cnyrM-1zg2-rg&s " alt="box model" width="400" height="300">
+    
+</body>
+</html>
