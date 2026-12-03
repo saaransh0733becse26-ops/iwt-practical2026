@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal | State University</title>
+  <style>
+    /* Visual Focus Indicator for Keyboard Users */
+    *:focus-visible {
+      outline: 3px solid #0056b3;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. SEMANTIC HEADER & SITE-WIDE NAVIGATION -->
+  <header>
+    <div class="logo">
+      <!-- Accessible Branding Image with clear alternative text -->
+      <img src="university-logo.png" alt="State University Home" width="200" height="50">
+    </div>
+    
+    <nav aria-label="Main Campus Navigation">
+      <ul>
+        <li><a href="/dashboard" aria-current="page">Dashboard</a></li>
+        <li><a href="/courses">Course Catalog</a></li>
+        <li><a href="/financial-aid">Financial Aid</a></li>
+        <li><a href="/support">Student Support</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 2. MAIN UNIQUE CONTENT -->
+  <main id="main-content">
+    
+    <!-- Clear Heading Hierarchy -->
+    <h1>Student Dashboard</h1>
+
+    <!-- 3. ARTICLE: Distinct Content Unit -->
+    <article class="announcement-banner">
+      <h2>Important Announcement</h2>
+      <p>Spring 2027 course registration begins next Monday. Ensure your account has no outstanding financial holds before attempting to enroll.</p>
+    </article>
+
+    <!-- 4. SECTION: Content Grouping -->
+    <section aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading">Current Class Schedule</h2>
+      
+      <!-- Accessible Data Table with clear relationships defined -->
+      <table border="1">
+        <caption>Fall Semester Enrolled Courses</caption>
+        <thead>
+          <tr>
+            <th scope="col">Course Code</th>
+            <th scope="col">Course Title</th>
+            <th scope="col">Days/Time</th>
+            <th scope="col">Instructor</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">CS 201</th>
+            <td>Data Structures</td>
+            <td>Mon/Wed 10:00 AM</td>
+            <td>Dr. A. Smith</td>
+          </tr>
+          <tr>
+            <th scope="row">ENG 102</th>
+            <td>Composition II</td>
+            <td>Tue/Thu 1:30 PM</td>
+            <td>Prof. B. Jones</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 5. ACCESSIBLE FORM CONTROL -->
+    <section aria-labelledby="feedback-heading">
+      <h2 id="feedback-heading">Course Advisor Feedback</h2>
+      
+      <form action="/submit-feedback" method="POST">
+        <div>
+          <!-- Explicitly linked Label and Input pair via "for" and "id" -->
+          <label class="label" for="advisor-name">Advisor Name:</label>
+          <input type="text" id="advisor-name" name="advisorName" required>
+        </div>
+
+        <div>
+          <!-- Fieldset and Legend grouping related checkboxes -->
+          <fieldset>
+            <legend>Rate your meeting experience:</legend>
+            
+            <input type="radio" id="exp-great" name="experience" value="great">
+            <label for="exp-great">Highly Helpful</label><br>
+
+            <input type="radio" id="exp-ok" name="experience" value="ok">
+            <label for="exp-ok">Satisfactory</label><br>
+
+            <input type="radio" id="exp-poor" name="experience" value="poor">
+            <label for="exp-poor">Needs Improvement</label>
+          </fieldset>
+        </div>
+
+        <!-- Native button tag instantly accessible to keyboards out of the box -->
+        <button type="submit">Submit Assessment</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- 6. ASIDE: Secondary Sidebar Material -->
+  <aside aria-label="Campus Resources Sidebar">
+    <h3>Quick Resources</h3>
+    <ul>
+      <li><a href="/library">Digital Library Access</a></li>
+      <li><a href="/it-help">IT Service Desk</a></li>
+      <li><a href="/tutoring">Tutoring Centers</a></li>
+    </ul>
+  </aside>
+
+  <!-- 7. FOOTER: Institutional Data -->
+  <footer>
+    <p>&copy; 2026 State University. All rights reserved.</p>
+    <p>Contact Support: <a href="mailto:helpdesk@university.edu">helpdesk@university.edu</a></p>
+  </footer>
+
+</body>
+</html>
+
+ 

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Styling Demonstration</title>
+
+  <!-- 1. INTERNAL CSS (Simulating your page layout, typography, and units) -->
+  <style>
+    /* Element Selector & Global Styles */
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f1f5f9; /* Hex Color */
+      color: #334155;
+      margin: 0;
+      padding: 2rem; /* Relative Unit */
+    }
+
+    /* Class Selector */
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 24px; /* Absolute Unit */
+      border-radius: 8px;
+      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    }
+
+    /* Typography & Text Styling */
+    h1 {
+      font-size: 2.25rem;
+      color: #0f172a;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Descendant Selector */
+    .container p {
+      line-height: 1.6;
+      font-size: 1rem;
+    }
+
+    /* ID Selector */
+    #highlight-box {
+      background-color: #f0fdf4;
+      border-left: 4px solid #22c55e;
+      padding: 12px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Main structural container styled via Internal CSS -->
+  <div class="container">
+    
+    <h1>CSS Styles Showcase</h1>
+    
+    <p>This paragraph is styled using <strong>Internal CSS</strong> located in the head tag. It uses a combination of relative units (rem) and precise line-spacing for clean typography.</p>
+
+    <!-- Section targeted by an ID Selector -->
+    <div id="highlight-box">
+      <p>This box is uniquely targeted using an <strong>ID selector</strong> (<code>#highlight-box</code>).</p>
+    </div>
+
+    <!-- Section demonstrating Inline CSS -->
+    <div style="margin-top: 24px;">
+      <!-- Inline style attribute applied directly to the element -->
+      <p style="color: #ea580c; font-weight: bold; background-color: #fff7ed; padding: 10px; border: 1px dashed #fdba74; border-radius: 4px;">
+        Alert: This specific line is styled using Inline CSS directly inside the HTML tag!
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
+E
